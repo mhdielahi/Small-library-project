@@ -43,7 +43,6 @@ function removeFromeLocalStorage(task) {
       tasks.splice(i, 1);
     }
   }
-
   if (tasks.length === 0) {
     localStorage.clear();
   } else {
